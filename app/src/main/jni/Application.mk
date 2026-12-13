@@ -14,9 +14,9 @@
 #
 
 APP_OPTIM := release
-APP_PLATFORM := android-21
-APP_ABI := armeabi-v7a arm64-v8a x86 x86_64
-APP_CFLAGS := -O3 -DPKGNAME=io/github/romanvht/byedpi/core
+APP_PLATFORM := android-31
+APP_ABI := arm64-v8a
+APP_CFLAGS := -O3 -DPKGNAME=com/projectmaterial/byedpi/core
 APP_CPPFLAGS := -O3 -std=c++11
 NDK_TOOLCHAIN_VERSION := clang
 APP_LDFLAGS := -Wl,-z,max-page-size=16384

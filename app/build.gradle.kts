@@ -15,7 +15,7 @@ android {
 
     defaultConfig {
         applicationId = "io.github.romanvht.byedpi"
-        minSdk = 21
+        minSdk = 31
         //noinspection OldTargetApi
         targetSdk = 36
         versionCode = 1830
